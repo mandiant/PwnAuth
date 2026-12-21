@@ -1,3 +1,10 @@
+This project is **archived** and is **no longer actively maintained or supported** by Google or Mandiant.
+
+- **No Support:** We do not provide any support, updates, or guarantees for this code.
+- **Research Purposes Only:** The code within this repository is intended for *research purposes only*.
+- **Secure Environment Recommended:** Due to the nature of this code, which may interact with or analyze malware, it is strongly recommended to run it only within a secure, isolated environment (e.g., a sandboxed virtual machine or enclave).
+- **No Malware Containment Guarantee:** There is no guarantee that malware analyzed with or exposed to this code will not break out of its intended environment, nor is there any guarantee against exploits or vulnerabilities within the code itself. Users assume all risks associated with using this code.
+
 # PwnAuth
 
 A web application framework for launching and managing OAuth abuse campaigns.
